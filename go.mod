@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/tokenrate instead.
 module github.com/xmidt-org/tokenrate
 
 go 1.25
